@@ -14,8 +14,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://trungtamdientuhalen.com.vn';
+
 export const metadata: Metadata = {
-  title: "Trung Tâm Điện Tử Bách Khoa",
+  title: "Trung Tâm Điện Tử Halen",
   description:
     "Dịch vụ sửa chữa Tivi chuyên nghiệp, chuyên sửa chữa Tivi tại nhà — nhanh chóng, giá rẻ, phục vụ khắp Hà Nội.",
   keywords: [
@@ -29,15 +31,15 @@ export const metadata: Metadata = {
     "sửa tv Cầu Giấy",
     "sửa tivi Cầu Giấy",
     "sửa tivi cầu giấy",
-    "sửa tv bách khoa",
-    "sua tv bach khoa",
-    "điện tử bách khoa",
-    "dien tu bach khoa",
-    "trung tam dien tu bach khoa",
-    "trung tâm điện tử bách khoa",
+    "sửa tv halen",
+    "sua tv halen",
+    "điện tử halen",
+    "dien tu halen",
+    "trung tam dien tu halen",
+    "trung tâm điện tử halen",
     "sua chua tv",
     "sua tivi ha noi",
-    "sua tivi bach khoa",
+    "sua tivi halen",
     "tv repair",
     "TV repair",
     "television repair",
@@ -49,16 +51,16 @@ export const metadata: Metadata = {
     icon: "/favicon.png",
   },
   openGraph: {
-    title: "Trung Tâm Điện Tử Bách Khoa",
+    title: "Trung Tâm Điện Tử Halen",
     description: "Dịch vụ sửa chữa Tivi chuyên nghiệp, chuyên sửa chữa Tivi tại nhà — nhanh chóng, giá rẻ, phục vụ khắp Hà Nội.",
-    url: "https://suatvbachkhoa.com.vn",
-    siteName: "Trung Tâm Điện Tử Bách Khoa",
+    url: siteUrl,
+    siteName: "Trung Tâm Điện Tử Halen",
     images: [
       {
-        url: "https://suatvbachkhoa.com.vn/favicon.png",
+        url: `${siteUrl}/favicon.png`,
         width: 800,
         height: 600,
-        alt: "Trung Tâm Điện Tử Bách Khoa logo",
+        alt: "Trung Tâm Điện Tử Halen logo",
       },
     ],
     locale: "vi_VN",
@@ -85,8 +87,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              name: "Trung Tâm Điện Tử Bách Khoa",
-              image: "https://suatvbachkhoa.com.vn/favicon.png",
+              name: "Trung Tâm Điện Tử Halen",
+              image: `${siteUrl}/favicon.png`,
               telephone: "+84-946-409-966",
               address: {
                 "@type": "PostalAddress",
@@ -95,7 +97,7 @@ export default function RootLayout({
                 addressLocality: "Hà Nội",
                 addressCountry: "VN",
               },
-              url: "https://suatvbachkhoa.com.vn",
+              url: siteUrl,
             }),
           }}
         />

@@ -20,12 +20,12 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             <Image
               src={Logo}
-              alt="Trung Tâm Điện Tử Bách Khoa"
+              alt="Trung Tâm Điện Tử Halen"
               width={48}
               height={48}
               className="object-contain transition-transform duration-200 hover:scale-110"
             />
-            <h3 className="text-xl font-bold">Trung Tâm Điện Tử Bách Khoa</h3>
+            <h3 className="text-xl font-bold">Trung Tâm Điện Tử Halen</h3>
           </div>
           <p className="mt-2 text-sm text-gray-300 max-w-[350px]">
             Chuyên sửa chữa Tivi tại nhà — nhanh chóng, giá rẻ, phục vụ khắp Hà Nội.
@@ -98,7 +98,7 @@ export default function Footer() {
 
       {/* Copyright */}
       <div className="mt-10 border-t border-blue-800 pt-4 text-sm text-center text-gray-400">
-        © {new Date().getFullYear()} Trung Tâm Điện Tử Bách Khoa. All rights reserved.
+        © {new Date().getFullYear()} Trung Tâm Điện Tử Halen. All rights reserved.
       </div>
     </footer>
   );

@@ -93,7 +93,7 @@ export const TV_ERRORS = [
     },
 ];
 
-export const COMMITMENT = "Trung Tâm Điện Tử Bách Khoa chuyên sửa chữa tất cả các loại tivi tận nhà, nhanh chóng với giá rẻ. Với tay nghề và am hiểu chuyên sâu, Kỹ thuật viên có thể bắt đúng bệnh và dứt điểm lỗi, hạn chế tối đa tái phát. Mục tiêu của chúng tôi là hướng đến một dịch vụ sửa Tivi uy tín và chất lượng nhất tại Hà Nội!";
+export const COMMITMENT = "Trung Tâm Điện Tử Halen chuyên sửa chữa tất cả các loại tivi tận nhà, nhanh chóng với giá rẻ. Với tay nghề và am hiểu chuyên sâu, Kỹ thuật viên có thể bắt đúng bệnh và dứt điểm lỗi, hạn chế tối đa tái phát. Mục tiêu của chúng tôi là hướng đến một dịch vụ sửa Tivi uy tín và chất lượng nhất tại Hà Nội!";
 
 export const FAQs = [
   {
@@ -101,7 +101,7 @@ export const FAQs = [
     answer: "Bạn chỉ cần gọi cho chúng tôi, kỹ thuật viên sẽ đến và kiểm tra hoàn toàn miễn phí.",
   },
   {
-    question: "Điện tử Bách Khoa có thể sửa dứt điểm các bệnh nào?",
+    question: "Điện tử Halen có thể sửa dứt điểm các bệnh nào?",
     answer: "Chúng tôi sửa tất cả các lỗi phổ biến như mất hình, mất tiếng, lỗi nguồn, bo khiển, panel, và hơn thế nữa.",
   },
   {

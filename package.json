@@ -1,12 +1,12 @@
 {
-  "name": "suatvbachkhoa",
+  "name": "trungtamdientuhalen",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "postbuild": "next-sitemap",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -p 3010",
     "lint": "next lint"
   },
   "dependencies": {

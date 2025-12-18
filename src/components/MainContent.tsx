@@ -45,7 +45,7 @@ export default function MainContent() {
         <div>
           <h2 className="text-3xl font-extrabold text-blue-900 mb-3 inline-block transition-transform duration-200 hover:scale-110">Về chúng tôi</h2>
           <p className="text-gray-700 font-medium mb-5 leading-relaxed text-base">
-            Trung Tâm Điện Tử Bách Khoa – Hơn 10 năm sửa chữa Tivi uy tín khắp Hà Nội!
+            Trung Tâm Điện Tử Halen – Hơn 10 năm sửa chữa Tivi uy tín khắp Hà Nội!
           </p>
 
           {/* About images with hover animation */}
@@ -67,7 +67,7 @@ export default function MainContent() {
           {/* About description */}
           <p className="text-gray-700 text-sm md:text-base leading-relaxed">
             Thành lập từ những năm <strong>2010</strong> và liên tục hoạt động cho tới nay,
-            <strong> Trung Tâm Điện Tử Bách Khoa</strong> chuyên sửa chữa tivi ở Hà Nội.
+            <strong> Trung Tâm Điện Tử Halen</strong> chuyên sửa chữa tivi ở Hà Nội.
             Đội ngũ khởi đầu với 3 kỹ thuật viên trình độ kỹ thuật lành nghề tốt nghiệp từ các trường
             <strong> Đại học & Cao đẳng</strong>.
             <br />
